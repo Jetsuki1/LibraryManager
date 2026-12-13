@@ -28,6 +28,6 @@ public class Book extends LibraryItem {
         return "Book: " + getTitle() + "\nAuthor: " + author + "\nYear: " + getYear() + "\nGenre: " + genre + "\nStatus: " + getStatus();
     }
     public String toString(){
-        return super.toString() + " byb " + author;
+        return super.toString() + " by " + author;
     }
 }
